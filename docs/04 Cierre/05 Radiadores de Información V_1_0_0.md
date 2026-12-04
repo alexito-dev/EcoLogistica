@@ -6,43 +6,49 @@
 |---|---|---|
 | EcoLogística Huancayo (DistriRápido S.A.C.) | Scrum híbrido: 4 sprints (ECO Sprint 1, 2 y 3 en Jira, más el Sprint 4 de cierre técnico) dentro de un cronograma predictivo de hitos (Acta). Tablero Jira del proyecto `ECO` y ramas cortas `sprint-N/*` en GitHub. | 1.0.0 |
 
-Los gráficos 1 a 3 son capturas del tablero Jira del proyecto (`continental-team-ecologistica.atlassian.net`, proyecto `ECO`), tomadas el 04/12/2026.
+Los gráficos 1 a 3 son capturas del tablero Jira del proyecto (`continental-team-ecologistica.atlassian.net`, tablero «ECO board»), tomadas el 04/12/2026. En Jira existen tres sprints oficiales (ids 36, 37 y 38) y un duplicado accidental (id 3). El Sprint 4 técnico no se registró en Jira.
 
 ---
 
 ## 1. Burndown Chart (Trabajo Restante)
 
-![Burndown Chart](evidencias/radiador-01-burndown.png)
+![Burndown Chart](evidencias/radiador-01-burndown.jpg)
+
+*Captura: Jira → Informes → Gráfica de trabajo pendiente en el sprint, ECO Sprint 2 (29/09–12/10/2026), estimación en puntos de historia.*
 
 **Análisis de velocidad y tasa de finalización:**
 
-- **Sprint 1:** compromiso de 10 puntos (ECO-9 y ECO-15) y velocidad 0 al corte del 28/09. La línea de trabajo restante quedó plana frente a la ideal porque no había código base. ECO-9 se completó después del corte y no se imputó al sprint.
-- **Sprint 2:** 10 de 10 puntos (ECO-12 y ECO-19) en `Listo` al 09/10.
-- **Sprints 3 y 4:** las tarjetas de una parte del alcance se crearon tarde o sin estimar (ECO-22, ECO-23 y ECO-24, y el trabajo de Conducción). Por eso su burndown no representa todo el trabajo hecho.
-
-Velocidad medible: **0 y 10 puntos** en los dos sprints con estimación completa. Lección: sin tarjetas estimadas al inicio del sprint, el burndown pierde su valor como radiador ([lecciones aprendidas](07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md)).
+- **La línea de trabajo restante no sigue a la ideal.** El sprint empezó con 0 puntos cargados. El 09/10, con el rebase funcional, el registro de cambios de alcance de la misma página muestra tarjetas que entraron y salieron del sprint ese día (ECO-9 con 5 puntos y ECO-20): la línea roja sube y vuelve a 0 en vertical.
+- Al cierre, el sprint contiene ECO-12 y ECO-19 en `Listo` (5 + 5 = 10 puntos, consultado en Jira el 04/12). Se cumplió lo comprometido, pero Jira no registró el avance día a día y la tasa de finalización real no se puede leer en este radiador.
+- **Velocidad medible:** 0 puntos en el Sprint 1 (corte del 28/09) y 10 puntos en el Sprint 2. El Sprint 3 duró 10 minutos en Jira (30/10, 14:59–15:09), así que su burndown no informa sobre el ritmo.
+- **Lección:** un burndown solo radia si las tarjetas están estimadas y se mueven el día en que cambia el trabajo ([lecciones aprendidas](07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md)).
 
 ## 2. Burnup Chart (Trabajo Completado y Cambios de Alcance)
 
-![Burnup Chart](evidencias/radiador-02-burnup.png)
+![Burnup Chart](evidencias/radiador-02-burnup.jpg)
+
+*Captura: Jira → Informes → Informe de trabajo completado, ECO Sprint 3 (30/10–13/11/2026).*
 
 **Análisis de crecimiento de alcance vs. trabajo aceptado:**
 
-- La línea de alcance sube en dos momentos: con el replanteamiento funcional del 09/10 (ECO-16 y ECO-20 como habilitadores) y con la regularización del 30/10 (ECO-22 a ECO-25). Ese crecimiento corresponde a trabajo que ya existía y se registró tarde, no a alcance nuevo del cliente.
-- El trabajo aceptado sube en escalones con los cierres del 09/10 y del 30/10. La brecha entre las dos líneas es el backlog diferido: ECO-13, ECO-14, ECO-15, ECO-21, ECO-24, ECO-26 y ECO-27 al 30/10.
-- El tablero de requisitos del [documento 04](04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md#32-flujo-acumulado--áreas-apiladas) completa esta lectura con los 24 RF: 10 cumplidos, 10 parciales y 4 diferidos al cierre.
+- **Alcance (rojo):** el sprint inició el 30/10 a las 14:59 con 10 puntos (ECO-14, ECO-17, ECO-22, ECO-23 y ECO-24). A las 15:04 se retiraron ECO-14 (KPI reales) y ECO-24 (WCAG), y el alcance **bajó de 10 a 5 puntos**. Fue una reducción de alcance, no un crecimiento.
+- **Trabajo completado (verde):** subió a 5 puntos el mismo día, cuando se aceptaron ECO-22, ECO-23, ECO-17 y ECO-25. Se completó el 100 % del alcance reducido.
+- **Directriz (gris):** proyecta 5 puntos al 13/11, pero el sprint se cerró el 30/10. La regularización administrativa (sprint creado, iniciado y cerrado el mismo día) hace que el burnup muestre la aceptación y no la ejecución técnica, que ocurrió entre el 09/10 y el 30/10.
+- Lo retirado (ECO-14 y ECO-24) se completó en el Sprint 4, como muestran el [flujo acumulado de requisitos](04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md#32-flujo-acumulado--áreas-apiladas) y la [Revisión del Sprint 4](../03%20Implementaci%C3%B3n/Sprint%2004/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md).
 
 ## 3. Task Board / Tablero Kanban
 
-![Task Board](evidencias/radiador-03-kanban.png)
+![Task Board](evidencias/radiador-03-kanban.jpg)
+
+*Captura: Jira → Backlog del tablero ECO al 04/12/2026. El tablero no muestra columnas porque no hay sprint activo; el backlog lista el estado de cada tarjeta.*
 
 **Análisis de flujo y cuellos de botella identificados:**
 
-1. **Arranque (semanas 1–6):** todo en `Por hacer`. El cuello de botella fue la ausencia de código base y de un stack estable (IMP-007), no la capacidad del equipo.
-2. **Revisión y QA:** ECO-11 (geocodificación) quedó en revisión de QA. Las tarjetas esperan en esa columna porque una sola persona cubre calidad y operaciones.
-3. **Registro tardío:** parte del trabajo se hizo en GitHub sin pasar por el tablero. Por eso el tablero muestra menos tarjetas en curso de las que hubo en realidad: el radiador dejó de reflejar el flujo real.
+1. **El tablero quedó desfasado del código.** De 10 actividades del backlog, 5 figuran en `Por hacer`: ECO-15, ECO-18, ECO-21, ECO-26 y ECO-27. Otras 3 están en `En curso` (ECO-13, ECO-14 y ECO-24) y 2 en `En revisión / QA` (ECO-11 y ECO-28). Sin embargo, reenrutamiento (ECO-15), importación CSV (ECO-18), persistencia en PostgreSQL (ECO-21), visor de Conducción (ECO-13), KPI observados (ECO-14 y ECO-26), WCAG 45/45 (ECO-24) y Playwright con despliegue continuo (ECO-27) ya están implementados y probados en el repositorio desde el 20/11. **El cuello de botella principal fue la actualización del propio tablero:** el trabajo avanzó en GitHub sin mover las tarjetas, y el radiador dejó de reflejar el flujo real.
+2. **Cola en revisión:** ECO-11 (geocodificación) y ECO-28 (cobertura SonarQube) esperan en `En revisión / QA`. Calidad y operaciones dependía de una sola persona, y la puerta de SonarQube en CI no se activó.
+3. **Trabajo sin estimar:** 6 de las 10 tarjetas no tienen puntos («-»), así que el backlog no permite proyectar la velocidad del alcance restante.
 
-Acción adoptada: en la fase siguiente, ninguna rama `sprint-N/*` se abre sin su tarjeta en `En curso`, y el WIP se limita a 2 por persona.
+**Acción adoptada:** las tarjetas implementadas se pasan a `Listo` con el enlace a su commit. En la fase siguiente, ninguna rama `sprint-N/*` se abre sin su tarjeta en `En curso`, y el trabajo en curso se limita a 2 tarjetas por persona.
 
 ## 4. Mood Chart (Estado de Ánimo del Equipo)
 
@@ -78,4 +84,4 @@ Fuente completa: [Retrospectiva del Sprint 4](../03%20Implementaci%C3%B3n/Sprint
 
 | Versión | Fecha | Autor | Cambio |
 |---|---|---|---|
-| 1.0.0 | 04/12/2026 | Zorrilla Apumayta, Alex Jesus | Primera emisión: capturas de Jira, Mood Chart con escala y celdas por integrante, tablero de retrospectiva del Sprint 4. |
+| 1.0.0 | 04/12/2026 | Zorrilla Apumayta, Alex Jesus | Primera emisión: capturas reales de Jira (burndown del Sprint 2, burnup del Sprint 3 y backlog), Mood Chart con escala y celdas por integrante, tablero de retrospectiva del Sprint 4. |
