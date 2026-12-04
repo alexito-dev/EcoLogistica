@@ -12,7 +12,7 @@ def test_api_envia_cabeceras_de_seguridad_aun_sin_sesion():
     assert response.status_code == 401
     assert response.headers["x-content-type-options"] == "nosniff"
     assert response.headers["x-frame-options"] == "DENY"
-    assert response.headers["referrer-policy"] == "no-referrer"
+    assert response.headers["referrer-policy"] == "strict-origin-when-cross-origin"
     assert response.headers["content-security-policy"] == "default-src 'none'; frame-ancestors 'none'"
 
 

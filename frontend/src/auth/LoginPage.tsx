@@ -113,19 +113,6 @@ export default function LoginPage() {
   return (
     <div className="acceso">
       <section className="acceso__marca" aria-hidden="true">
-        <svg className="hero__arte" viewBox="0 0 600 400" preserveAspectRatio="xMidYMax slice">
-          <circle cx="470" cy="90" r="40" className="hero__sol" />
-          <path d="M0 330 C 140 270, 260 360, 380 310 S 540 260, 600 290 L 600 400 L 0 400 Z" className="hero__colina hero__colina--atras" />
-          <path d="M0 370 C 160 320, 300 390, 430 350 S 560 340, 600 355 L 600 400 L 0 400 Z" className="hero__colina hero__colina--frente" />
-          <g className="hero__arbol" transform="translate(150 268)">
-            <rect x="-3" y="26" width="6" height="32" rx="3" />
-            <circle cx="0" cy="16" r="22" />
-          </g>
-          <g className="hero__arbol hero__arbol--chico" transform="translate(205 292)">
-            <rect x="-2" y="16" width="4" height="22" rx="2" />
-            <circle cx="0" cy="10" r="14" />
-          </g>
-        </svg>
         <div className="acceso__marca-texto">
           <Logo tamano={56} />
           <p className="acceso__nombre">EcoLogística Huancayo</p>

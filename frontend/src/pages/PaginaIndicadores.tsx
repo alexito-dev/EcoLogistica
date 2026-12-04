@@ -75,6 +75,7 @@ export default function PaginaIndicadores() {
   return (
     <>
       <Hero
+        seccion="Resultados"
         titulo="Indicadores"
         subtitulo="Estimaciones de planificación y, aparte, resultados observados con las entregas que Conducción registró."
         accion={

@@ -8,9 +8,9 @@
 [![CI](https://github.com/alexito-dev/EcoLogistica/actions/workflows/ci.yml/badge.svg)](https://github.com/alexito-dev/EcoLogistica/actions/workflows/ci.yml)
 [![Tests](https://github.com/alexito-dev/EcoLogistica/actions/workflows/tests.yml/badge.svg)](https://github.com/alexito-dev/EcoLogistica/actions/workflows/tests.yml)
 [![Deploy production](https://github.com/alexito-dev/EcoLogistica/actions/workflows/deploy-production.yml/badge.svg)](https://github.com/alexito-dev/EcoLogistica/actions/workflows/deploy-production.yml)
-[![Estado](https://img.shields.io/badge/Estado-Implementaci%C3%B3n%20%C2%B7%20Sprint%204-2ea44f?style=flat-square)](docs/03%20Implementaci%C3%B3n/Sprint%2004)
+[![Estado](https://img.shields.io/badge/Estado-Cierre%20del%20proyecto-2ea44f?style=flat-square)](docs/04%20Cierre)
 [![SonarQube (análisis histórico 9b31dd0)](https://img.shields.io/badge/SonarQube%209b31dd0-PASSED%20hist%C3%B3rico-4c9a2a?style=flat-square)](docs/03%20Implementaci%C3%B3n/Sprint%2003/03%20Calidad%20de%20c%C3%B3digo%20V_1_0_0.md)
-[![Versión](https://img.shields.io/badge/Versión-En%20desarrollo-blue?style=flat-square)](README.md)
+[![Versión](https://img.shields.io/badge/Versión-v1.0.0-blue?style=flat-square)](README.md)
 [![Stack](https://img.shields.io/badge/Stack-React%20%2B%20FastAPI-025B29?style=flat-square)](docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_1_0.md)
 [![Metodología](https://img.shields.io/badge/Metodología-Scrum%20%2B%20ramas%20cortas-6f42c1?style=flat-square)](docs/01%20Inicio/01.%20Selecci%C3%B3n%20del%20enfoque%20del%20proyecto%20V_1_0_0.md)
 [![Curso](https://img.shields.io/badge/Asignatura-Taller%20de%20Proyectos%202-0969da?style=flat-square)](README.md)
@@ -24,7 +24,7 @@
 
 ---
 
-## Estado actual (cierre del Sprint 4 · 20/11/2026)
+## Estado actual (cierre del proyecto · 04/12/2026)
 
 **EcoLogística Huancayo** ayuda a la empresa DistriRápido S.A.C. a repartir pedidos en Huancayo con menos kilómetros, más puntualidad y menos CO₂. Una persona de **Planificación** registra los pedidos, genera y guarda las rutas del día y asigna conductor; la persona **Conductora** abre «Mi ruta», marca cada entrega y reporta incidencias; Planificación las atiende y los **Indicadores** muestran lo que realmente ocurrió.
 
@@ -48,14 +48,17 @@
 | [`green-audit.yml`](.github/workflows/green-audit.yml) | Auditoría Lighthouse con umbrales de rendimiento y peso | Ejecución por rama |
 | [`monitoreo.yml`](.github/workflows/monitoreo.yml) | Cada 6 horas sondea `/health` del entorno desplegado y registra disponibilidad y latencia | Se activa al definir `PRODUCTION_URL` |
 
-Pruebas al cierre: **230 de backend** (9 de PostgreSQL se ejecutan solo en CI), **134 de frontend** y la suite E2E (24 pruebas en Chromium; los flujos críticos también en Firefox y WebKit).
+Pruebas al cierre (04/12/2026): **231 de backend** aprobadas (9 de PostgreSQL se ejecutan solo en CI), **134 de 134 de frontend** y la suite E2E (24 pruebas en Chromium; los flujos críticos también en Firefox y WebKit). Producción: el monitoreo registró **30 de 30** sondas correctas entre el 20/11 y el 04/12.
+
+**Cierre del proyecto (semana 16):** los siete documentos de cierre están en [`docs/04 Cierre`](#94-fase-04-cierre) y el video en [`docs/05 Video proyecto`](docs/05%20Video%20proyecto). Resultado EVM: SPI 0,65, CPI 0,80, alcance ponderado 62,5 % (15 de 24 puntos de RF).
 
 **Qué falta (dicho con transparencia):**
 
-- **Despliegue automático desde GitHub:** la aplicación **ya está publicada** en https://ecologistica.arno.services (VPS con Docker y HTTPS, datos sintéticos). Falta cargar en el repositorio el secreto `DEPLOY_SSH_KEY` y la variable `PRODUCTION_URL` para que `deploy-production.yml` y `monitoreo.yml` actúen solos (guía en la [sección 8.9](#89-despliegue-a-producción-un-solo-servicio)).
+- **Despliegue automático:** activo desde el 20/11/2026. Cada `push` a `main` ejecuta CI y Tests y publica en https://ecologistica.arno.services por SSH (`DEPLOY_SSH_KEY` y `PRODUCTION_URL` cargados); `monitoreo.yml` mide `/health` cada 6 horas.
 - **Usabilidad SUS (a ampliar):** el SUS dio **77,5 / 100 (grado B+, n = 5, supera el umbral de 68)**, pero la muestra son estudiantes y egresados de Ingeniería de Sistemas, y no se registraron la finalización ni el tiempo por tarea. Falta repetirlo con personal de Planificación y Conducción de DistriRápido S.A.C. ([informe](docs/03%20Implementaci%C3%B3n/Sprint%2004/04%20Usabilidad%20V_1_0_0.md)).
 - **SonarQube vigente, protección de `main` y revisión por pares, y tarjetas de Jira del cierre:** pendientes (ver la [Retrospectiva](docs/03%20Implementaci%C3%B3n/Sprint%2004/02%20Retrospectiva%20del%20Sprint%20V_1_0_0.md#acciones-a-realizar)).
 - **Motor VRPTW completo (EN-001):** el re-enrutamiento usa una heurística acotada.
+- **Requisitos diferidos a una fase posterior:** RF-04.2 (advertencias de tráfico), RF-06.1 (reporte PDF), RF-09.1 (preferencias del cliente) y RF-10.1 (compensación de CO₂); ver el [Reporte final](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md).
 
 **Entregables de la Inspección 5 (Sprint 4):** [01 Revisión](docs/03%20Implementaci%C3%B3n/Sprint%2004/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md) · [02 Retrospectiva](docs/03%20Implementaci%C3%B3n/Sprint%2004/02%20Retrospectiva%20del%20Sprint%20V_1_0_0.md) · [03 Análisis Playwright](docs/03%20Implementaci%C3%B3n/Sprint%2004/03%20Analisis%20PlayWrigth%20V_1_0_0.md) · [04 Usabilidad](docs/03%20Implementaci%C3%B3n/Sprint%2004/04%20Usabilidad%20V_1_0_0.md). El índice completo de documentos está en la [sección 9](#9-navegación-de-documentación).
 
@@ -122,7 +125,7 @@ Jira ya refleja la rebase funcional: ECO-12 y ECO-19 están en `Listo` dentro de
 
 **Cierre del Sprint 4 (20/11/2026).** Pasan **230 pruebas de backend (9 de PostgreSQL omitidas localmente y ejecutadas en CI), 134 de frontend y la suite E2E de Playwright (24 pruebas en Chromium y los flujos críticos en Firefox y WebKit) contra el build de producción**. La auditoría WCAG 2.2 AA pasa de 88,9 % a **45 de 45 criterios aplicables verificados por prueba** (sin certificación ni pruebas con lectores de pantalla). El cálculo de cobertura y el análisis SonarQube de los cortes anteriores **no se rehicieron** con el código nuevo. Detalle en la [Revisión del Sprint 04](docs/03%20Implementaci%C3%B3n/Sprint%2004/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md).
 
-La línea base funcional acordada para Sprint 1–4 está en [05. Plan funcional de sprints](docs/02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints.md), con criterios para flota y rutas y con los cortes históricos preservados.
+La línea base funcional acordada para Sprint 1–4 está en [05. Plan funcional de sprints](docs/02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md), con criterios para flota y rutas y con los cortes históricos preservados.
 
 ---
 
@@ -462,7 +465,7 @@ Implementado con OpenSpec en los cambios `registro-pedidos` (registrar, consulta
 
 ### 8.9. Despliegue a producción (un solo servicio)
 
-La sesión usa cookies `HttpOnly` + `SameSite=Strict`, que solo funcionan si la interfaz y la API comparten origen. Por eso el `Dockerfile` construye la interfaz y FastAPI la entrega junto con la API (`FRONTEND_DIST`). **Producción actual:** VPS con Docker y Traefik, en https://ecologistica.arno.services, publicada con `bash deploy/vps/desplegar.sh` (sube el código, construye la imagen, arranca la aplicación con su base PostGIS y espera `/health`; solo toca `/root/ecologistica` y los contenedores `ecologistica_*`). Para que GitHub lo haga solo: secreto `DEPLOY_SSH_KEY` (clave privada con acceso al servidor) y variable `PRODUCTION_URL`; opcionales `DEPLOY_SERVER` y `DEPLOY_HOST`. Las claves de la aplicación se generan una vez en el servidor (`/root/ecologistica/.env`) y no se versionan.
+La sesión usa cookies `HttpOnly` + `SameSite=Strict`, que solo funcionan si la interfaz y la API comparten origen. Por eso el `Dockerfile` construye la interfaz y FastAPI la entrega junto con la API (`FRONTEND_DIST`). **Producción actual:** VPS con Docker y Traefik, en https://ecologistica.arno.services, publicada con `bash deploy/vps/desplegar.sh` (sube el código, construye la imagen, arranca la aplicación con su base PostGIS y espera `/health`; solo toca `/root/ecologistica` y los contenedores `ecologistica_*`). GitHub lo hace solo en cada `push` a `main` o etiqueta `v*` (`deploy-production.yml`), con el secreto `DEPLOY_SSH_KEY` (clave privada con acceso al servidor) y la variable `PRODUCTION_URL` ya configurados; opcionales `DEPLOY_SERVER` y `DEPLOY_HOST`. Las claves de la aplicación se generan una vez en el servidor (`/root/ecologistica/.env`) y no se versionan.
 
 **Alternativa con [Render](https://render.com)** (plan gratuito):
 
@@ -477,7 +480,7 @@ Verificación local previa: `vite build` con `VITE_API_URL=/api/v1`, arrancar la
 
 ## 9. Navegación de Documentación
 
-Acceso directo a los documentos versionados. Las carpetas de Seguimiento y Control y de Cierre ya están reservadas, pero aún contienen solo `.gitkeep`; sus entregables siguen pendientes.
+Acceso directo a los documentos versionados, por fase. Cada documento tiene un enlace de vuelta a este README.
 
 ### 9.1. Fase 01: Inicio
 
@@ -503,7 +506,7 @@ Artefactos de la semana 4: transformación ágil, configuración y evidencias Ji
 - [02. Artefactos Jira](docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_0_0.md)
 - [03. Registro de riesgos](docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_0_0.md)
 - [04. Presupuesto del proyecto](docs/02%20Planificaci%C3%B3n/04%20Presupuesto%20del%20proyecto%20V_1_0_0.md)
-- [05. Plan funcional de sprints](docs/02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints.md)
+- [05. Plan funcional de sprints](docs/02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md)
 
 ### 9.3. Fase 03: Implementación
 
@@ -569,14 +572,27 @@ Flujos de GitHub Actions (con sus insignias al inicio de este README): [`ci.yml`
 
 Carpeta completa: [docs/03 Implementación](docs/03%20Implementaci%C3%B3n/)
 
-### 9.4. Material técnico adicional
+### 9.4. Fase 04: Cierre
+
+Entregables de la **Semana 16** (evaluación final y cierre, 04/12/2026), en [`docs/04 Cierre`](docs/04%20Cierre):
+
+| # | Documento | Contenido principal |
+|---|---|---|
+| 01 | [Reporte de Estado](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md) | Alcance, cronograma, costos, proyección y riesgos del periodo de cierre |
+| 02 | [Reporte de Variación](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md) | Variación de cronograma, costo y calidad con causa raíz y respuesta |
+| 03 | [Reporte de Análisis de Valor Ganado - EVM](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) | PV, EV, AC, SV, CV, SPI, CPI y tres EAC con justificación |
+| 04 | [Tableros de Control - Híbridos](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md) | Semáforo RAG, tendencia EVM, flujo acumulado, burbujas SPI/CPI/CSI y medidores |
+| 05 | [Radiadores de Información](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md) | Burndown, Burnup, Kanban, Mood Chart y retrospectiva |
+| 06 | [Reporte Final del Proyecto](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md) | Desempeño predictivo y adaptativo, riesgos y evaluación del éxito |
+| 07 | [Reporte Final de Lecciones Aprendidas](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md) | Matriz de aprendizajes por categoría y conclusiones |
+
+Video del proyecto (≈ 5 min: 1 min de *elevator pitch* y 4 min de demostración): [`docs/05 Video proyecto`](docs/05%20Video%20proyecto).
+
+Documentos previos actualizados al cierre: [05. Plan funcional de sprints V_1_17_0](docs/02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md) (historial de cambios al final del archivo).
+
+### 9.5. Material técnico adicional
 
 - [Material técnico de soporte](docs/otros/)
-
-### 9.5. Fases pendientes
-
-- [Seguimiento y Control](docs/04%20Seguimiento%20y%20Control/) — directorio reservado, sin entregables.
-- [Cierre](docs/05%20Cierre/) — directorio reservado, sin entregables.
 
 ---
 

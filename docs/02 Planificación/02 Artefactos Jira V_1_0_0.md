@@ -90,7 +90,7 @@ Como equipo, usamos la matriz de responsabilidades vigente, no un reparto arbitr
 4. La autorización del usuario permitió cerrar Sprint 2 e iniciar Sprint 3 el 30/10/2026. Para cerrar Sprint 3 y aceptar historias todavía requerimos las verificaciones y decisiones correspondientes; no anticipamos resultados.
 5. No asignamos puntos nuevos. Ajustamos los responsables de ECO-17, ECO-22, ECO-23, ECO-24 y las épicas ECO-3 y ECO-4 siguiendo la matriz de responsabilidades registrada en README; el equipo deberá confirmar carga y disponibilidad en Planning. Las historias creadas a posteriori no computan como velocidad original.
 
-[Consulta del Sprint 3 en Jira](https://continental-team-ecologistica.atlassian.net/jira/software/projects/ECO/boards/2/backlog) · [Plan funcional vigente](05%20Plan%20funcional%20de%20sprints.md) · [Revisión del Sprint 3](../03%20Implementaci%C3%B3n/Sprint%2003/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md)
+[Consulta del Sprint 3 en Jira](https://continental-team-ecologistica.atlassian.net/jira/software/projects/ECO/boards/2/backlog) · [Plan funcional vigente](05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md) · [Revisión del Sprint 3](../03%20Implementaci%C3%B3n/Sprint%2003/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md)
 
 ---
 
@@ -176,7 +176,7 @@ Los puntos de los ítems con estimación marcada corresponden a los valores cons
 
 La planificación original asignaba flota y optimización a Sprint 2; una replanificación posterior priorizó HU-001 y MFA. El 09/10 se acordó la línea base vigente: Sprint 1 MFA/pedidos, Sprint 2 flota y Sprint 3 rutas. Las metas de Jira y las historias de flota se actualizaron para coincidir. El Sprint 1 conserva su corte y pertenencia histórica; los habilitadores de pedidos y MFA ya completados no se añaden a una iteración cerrada. El Sprint 3 sigue sujeto a Planning, sin inventar estimación, responsables ni compromiso.
 
-El orden propuesto se guía por tareas completas de usuario, no por componentes técnicos sueltos. El estado comprobado y los límites del incremento del Sprint 2, más las propuestas funcionales posteriores, están detallados en [05. Plan funcional de sprints](05%20Plan%20funcional%20de%20sprints.md).
+El orden propuesto se guía por tareas completas de usuario, no por componentes técnicos sueltos. El estado comprobado y los límites del incremento del Sprint 2, más las propuestas funcionales posteriores, están detallados en [05. Plan funcional de sprints](05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md).
 
 ## 4. Evidencias del proyecto Jira `ECO`
 

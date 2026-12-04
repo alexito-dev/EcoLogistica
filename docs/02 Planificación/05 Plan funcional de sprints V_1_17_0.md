@@ -7,9 +7,15 @@
 | Campo | Valor |
 |---|---|
 | Proyecto | EcoLogística Huancayo |
-| Versión | 1.16.0 |
-| Fecha | 20/11/2026 |
+| Versión | 1.17.0 |
+| Fecha | 04/12/2026 |
 | Enfoque | Cada sprint debe dejar una tarea real que una persona pueda completar en el sistema. |
+
+## Cierre del proyecto — 04/12/2026
+
+El proyecto cierra con los cuatro sprints entregados y el producto publicado en https://ecologistica.arno.services con despliegue automático y monitoreo. Alcance ponderado: **15 de 24 puntos de RF (62,5 %)**. Se difieren formalmente a una fase posterior RF-04.2, RF-06.1, RF-09.1, RF-10.1 y el motor VRPTW completo (EN-001). El análisis de desempeño está en [docs/04 Cierre](../04%20Cierre/): [estado](../04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md), [variación](../04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md), [EVM](../04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) y [reporte final](../04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md).
+
+---
 
 ## Estado final de los tres primeros incrementos — 30/10/2026
 
@@ -66,7 +72,7 @@ La distribución funcional vigente queda así: Sprint 1 reúne acceso MFA y role
 | **Sprint 1** · 14/09–28/09; cerrado 09/10 | Que Planificación entre con MFA y roles, registre pedidos, los consulte y conserve los datos tras reiniciar la API. | El incremento funcional está implementado y comprobado. El corte original del 28/09 queda en 0/2 historias: ECO-15 sigue pendiente y el trabajo incorporado por la rebase posterior no se cuenta como velocidad histórica. ECO-9 sigue mostrando su historial de asignación original; ECO-16 y ECO-20 quedaron completadas en el backlog porque Jira no permite añadirlas al sprint cerrado. |
 | **Sprint 2** · 29/09–13/10, alcance reordenado | Que Administración mantenga vehículos y que Planificación configure disponibilidad y turno por fecha para determinar unidades elegibles. | **Criterios E2E de flota aprobados el 09/10/2026** en navegador con MFA, API y PostGIS temporales: alta/edición y unicidad, validaciones, disponibilidad con motivo, exclusión de mantenimiento/inactivos y persistencia tras reiniciar. Jira ya refleja ECO-12 y ECO-19 en `Listo` (2/2 historias, 10 puntos). El usuario confirmó el 09/10 la aprobación del incremento; Jira mantiene el sprint activo hasta su cierre administrativo. |
 | **Sprint 3** · en revisión (Inspección 03, semana 11) | Que Planificación genere una ruta guardada a partir de pedidos pendientes y vehículos elegibles, y vuelva a consultar el orden de paradas, cargas y ventanas horarias. | **Al 30/10/2026:** rutas por fecha con mapa, guardado y reapertura, indicadores y CI implementados; cumplen los 5 criterios. Las rutas se guardan en un archivo local; su paso a PostgreSQL (EN-005) queda para el Sprint 4. Detalle en la [Revisión del Sprint 03](../03%20Implementaci%C3%B3n/Sprint%2003/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md). |
-| **Sprint 4** · corte 20/11/2026 (Inspección 5) | Que Conducción consulte su ruta, marque el avance de las entregas y reporte incidencias para que Planificación pueda actuar; y que cada cambio se compruebe y publique de forma automática (CI/CD, Playwright en tres navegadores, rendimiento, disponibilidad) y se mida la usabilidad con SUS. | Implementado: Mi ruta, avance de entregas, incidencias, seguimiento, reprogramación y reoptimización, indicadores observados, importación de pedidos, cuentas y rutas en PostgreSQL, WCAG 45/45 por pruebas, flujos `ci.yml`, `tests.yml` y `deploy-production.yml` y Playwright en Chromium, Firefox y WebKit. Medido: SUS 77,5 (grado B+, n = 5, muestra por conveniencia). Pendiente: repetir el SUS con personal de DistriRápido S.A.C. y activar el despliegue automático desde GitHub. Detalle en la [Revisión del Sprint 4](../03%20Implementaci%C3%B3n/Sprint%2004/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md). |
+| **Sprint 4** · corte 20/11/2026 (Inspección 5) | Que Conducción consulte su ruta, marque el avance de las entregas y reporte incidencias para que Planificación pueda actuar; y que cada cambio se compruebe y publique de forma automática (CI/CD, Playwright en tres navegadores, rendimiento, disponibilidad) y se mida la usabilidad con SUS. | Implementado: Mi ruta, avance de entregas, incidencias, seguimiento, reprogramación y reoptimización, indicadores observados, importación de pedidos, cuentas y rutas en PostgreSQL, WCAG 45/45 por pruebas, flujos `ci.yml`, `tests.yml` y `deploy-production.yml` y Playwright en Chromium, Firefox y WebKit. Medido: SUS 77,5 (grado B+, n = 5, muestra por conveniencia). Pendiente: repetir el SUS con personal de DistriRápido S.A.C. El despliegue automático desde GitHub quedó activo el 20/11 (`deploy-production.yml` por SSH, ejecución 44801316571). Detalle en la [Revisión del Sprint 4](../03%20Implementaci%C3%B3n/Sprint%2004/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md). |
 
 ## Qué debe poder hacerse al terminar Sprint 2: gestión de flota
 
@@ -218,3 +224,4 @@ Esta definición sirve para juzgar el incremento de un sprint. No significa que 
 | 1.14.0 | 30/10/2026 | Hilario Talavera, Alexander Daniel | Se registra el resultado del Sprint 3 frente a sus cinco criterios (3/5), se enlazan los documentos del Sprint 03 y se agregan SonarQube, OWASP y WCAG a la definición de sprint útil. |
 | 1.15.0 | 30/10/2026 | Hilario Talavera, Alexander Daniel | Se registra que el Sprint 3 cumple sus cinco criterios tras guardar las rutas y medir el motor. |
 | 1.16.0 | 20/11/2026 | Hilario Talavera, Alexander Daniel | Se añade el cierre técnico del Sprint 4 (CI/CD, Playwright en tres navegadores, rendimiento, disponibilidad y usabilidad SUS) con sus criterios y su resultado verificable. |
+| 1.17.0 | 04/12/2026 | Zorrilla Apumayta, Alex Jesus | Cierre del proyecto: se registra el despliegue automático activo desde el 20/11, se enlazan los siete documentos de cierre (`docs/04 Cierre`) y se versiona el nombre del archivo (V_1_17_0). |

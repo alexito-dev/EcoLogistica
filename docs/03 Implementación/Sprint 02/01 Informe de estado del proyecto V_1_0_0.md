@@ -111,7 +111,7 @@ Leyenda: 🟢 en control · 🟡 atención · 🔴 fuera de lo planificado.
 1. **Para la revisión del 09/10:** mostrar el incremento de flota y registrar los acuerdos del Product Owner. El Sprint 2 tiene sus dos incidencias de flota en `Listo` y permanece activo hasta el cierre administrativo. ECO-20 sigue sin puntos aprobados ni persona asignada; los archivos licenciados de Codec Pro también siguen pendientes.
 2. **Propuesta para Sprint 3, aún sin aprobar:** que Planificación elija pedidos pendientes, los asigne a vehículos con disponibilidad ya persistida en Sprint 2, y genere una ruta guardada que pueda volver a consultar. El alcance de rutas requiere persistencia de rutas y paradas (EN-005), generación de una secuencia factible (HU-004) y su medición (EN-001), además de integrar el flujo completo. HU-003 y HU-009 de gestión de flota quedan en Sprint 2 y ya cuentan con implementación. La capacidad, los puntos y la división final se confirman en el Planning; no se cuentan piezas técnicas aisladas como incremento terminado.
 3. **Trabajo de calidad que acompaña ese flujo:** acordar cómo aplicar CI (EN-006), revisión cruzada y ramas breves en los PR; confirmar con el equipo la disposición de la rama `developer` antes de retirarla.
-4. El alcance propuesto para Sprint 4 y sus historias se revisa después de estimar Sprint 3; ver el [Plan funcional de sprints](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints.md).
+4. El alcance propuesto para Sprint 4 y sus historias se revisa después de estimar Sprint 3; ver el [Plan funcional de sprints](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md).
 
 ## Notas
 

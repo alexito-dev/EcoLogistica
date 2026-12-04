@@ -6,7 +6,7 @@
 | Corte | 13/11/2026 |
 | Rama | `sprint-4/green-it-calidad` |
 | Propósito | Que Conducción consulte su ruta, marque cada entrega y reporte incidencias, y que Planificación actúe sobre ellas; cerrar la deuda de los Sprints 1–3 y la Inspección 04 (Green IT) |
-| Plan de referencia | [05. Plan funcional de sprints](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints.md) |
+| Plan de referencia | [05. Plan funcional de sprints](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md) |
 
 > **Alcance de este documento.** Registra lo implementado y verificado en el repositorio. **No** afirma el estado de las tarjetas de Jira (no se verificó desde este entorno): los identificadores se citan para que el equipo las actualice. Tampoco documenta reuniones, asistencia ni votaciones del equipo que no consten.
 

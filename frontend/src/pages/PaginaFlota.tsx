@@ -87,6 +87,7 @@ export default function PaginaFlota({ puedeAdministrar, puedePlanificar }: Props
   const bajasEmisiones = vehiculos.filter((v) => v.combustible === 'ELECTRICO' || v.combustible === 'HIBRIDO' || v.combustible === 'GNV').length
   return <>
     <Hero
+      seccion="Flota y turnos"
       titulo="Flota"
       subtitulo={puedeAdministrar ? 'Administre los vehículos y consulte su disponibilidad para planificar.' : 'Consulte la flota y declare qué unidades estarán disponibles para planificar.'}
       accion={

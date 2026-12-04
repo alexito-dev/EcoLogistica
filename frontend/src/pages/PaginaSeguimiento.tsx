@@ -76,6 +76,7 @@ export default function PaginaSeguimiento() {
   return (
     <>
       <Hero
+        seccion="Operación del día"
         titulo="Seguimiento"
         subtitulo="Asigne conductores a las rutas guardadas, revise el avance de las entregas y atienda las incidencias."
         accion={

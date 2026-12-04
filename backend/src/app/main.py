@@ -34,7 +34,8 @@ PREFIJO_API = "/api/v1"
 CABECERAS_SEGURIDAD = {
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "DENY",
-    "Referrer-Policy": "no-referrer",
+    # Las teselas de OpenStreetMap exigen el origen en el Referer (política de uso); se envía solo el origen, nunca la ruta.
+    "Referrer-Policy": "strict-origin-when-cross-origin",
 }
 CSP_API = "default-src 'none'; frame-ancestors 'none'"
 

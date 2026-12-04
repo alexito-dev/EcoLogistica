@@ -179,6 +179,7 @@ export default function PaginaMiRuta() {
   return (
     <>
       <Hero
+        seccion="Conducción"
         titulo="Mi ruta"
         subtitulo="Consulte sus paradas en orden, marque cada entrega y reporte incidencias."
         accion={

@@ -34,7 +34,7 @@ No presentamos esta regularización del 30/10 como una reunión de aceptación a
 |---|---|
 | Versión | 1.0.0 |
 | Sprint | ECO Sprint 3 — alcance funcional "rutas" (plan funcional del 09/10/2026) |
-| Meta del sprint | "Planificación elige pedidos pendientes y solicita una ruta que después puede volver a abrir." ([05. Plan funcional de sprints](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints.md#qué-debe-poder-hacerse-al-terminar-sprint-3)) |
+| Meta del sprint | "Planificación elige pedidos pendientes y solicita una ruta que después puede volver a abrir." ([05. Plan funcional de sprints](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md#qué-debe-poder-hacerse-al-terminar-sprint-3)) |
 | Inspección | Semana 11 · Inspección 03 — Sprint 03 (SonarQube, WCAG, OWASP) |
 | Rama de trabajo | `sprint-3/calidad-owasp-wcag` (desde `main`, integra `feature/rutas-indicadores`) |
 | Verificación técnica de la demostración | 30/10/2026, servidores locales (API en memoria con datos sintéticos de demostración) |
@@ -54,7 +54,7 @@ No presentamos esta regularización del 30/10 como una reunión de aceptación a
 
 ### Definición de Hecho aplicada
 
-Se considera **Hecho** un elemento cuando: (1) el recorrido funciona desde la interfaz con sesión MFA y el rol correcto; (2) tiene pruebas automatizadas de API y de interfaz que pasan; (3) su especificación OpenSpec está archivada; (4) compila en producción y pasa el *Quality Gate* de SonarQube; y (5) cumple la regla de persistencia que prometa la historia (si guarda algo, sobrevive al reinicio). Es la definición del [plan funcional](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints.md#cuándo-damos-por-útil-un-sprint), más los controles de calidad de este sprint.
+Se considera **Hecho** un elemento cuando: (1) el recorrido funciona desde la interfaz con sesión MFA y el rol correcto; (2) tiene pruebas automatizadas de API y de interfaz que pasan; (3) su especificación OpenSpec está archivada; (4) compila en producción y pasa el *Quality Gate* de SonarQube; y (5) cumple la regla de persistencia que prometa la historia (si guarda algo, sobrevive al reinicio). Es la definición del [plan funcional](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md#cuándo-damos-por-útil-un-sprint), más los controles de calidad de este sprint.
 
 ### Estado por elemento del backlog
 
@@ -70,7 +70,7 @@ Se considera **Hecho** un elemento cuando: (1) el recorrido funciona desde la in
 | **EN-005 / ECO-21 — Persistir rutas y cuentas** | Las rutas ya sobreviven al reinicio mediante un archivo local; las cuentas siguen en archivo y ninguna de las dos pasó a PostgreSQL. | — | **Parcial** | [`rutas/guardadas.py`](../../../backend/src/app/rutas/guardadas.py) |
 | **EN-001 — Benchmark del motor (≤ 45 s)** | Script [`benchmark_rutas.py`](../../../backend/scripts/benchmark_rutas.py) con datos sintéticos reproducibles: 150 pedidos y 12 vehículos en 1,13 s (objetivo ≤ 45 s). | ✔ | **Hecho** con datos sintéticos | [Pruebas de sistema](20261030%20Pruebas%20de%20sistema%20V_1_0_0.md#6-benchmark-del-motor-de-rutas-en-001) |
 
-**Estado en Jira:** Las tarjetas HU-004, EN-001 y la de indicadores no existían en Jira al corte del 09/10 ([plan funcional](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints.md#tamaño-y-estado-actual-del-trabajo-candidato)); la velocidad oficial del Sprint 3 se calculará al cerrarlo en Jira.
+**Estado en Jira:** Las tarjetas HU-004, EN-001 y la de indicadores no existían en Jira al corte del 09/10 ([plan funcional](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md#tamaño-y-estado-actual-del-trabajo-candidato)); la velocidad oficial del Sprint 3 se calculará al cerrarlo en Jira.
 
 ### Criterios de revisión del Sprint 3 (plan funcional)
 

@@ -13,7 +13,7 @@
 | Versión | 1.0.0 |
 | Fecha | 30/10/2026 |
 | Alcance | Cierre del Sprint 3 y trabajo propuesto para el Sprint 4 |
-| Base | [Plan funcional de sprints](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints.md), [01 Revisión](01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md) (pendientes) y [02 Retrospectiva](02%20Retrospectiva%20del%20Sprint%20V_1_0_0.md) (acciones) |
+| Base | [Plan funcional de sprints](../../02%20Planificaci%C3%B3n/05%20Plan%20funcional%20de%20sprints%20V_1_17_0.md), [01 Revisión](01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md) (pendientes) y [02 Retrospectiva](02%20Retrospectiva%20del%20Sprint%20V_1_0_0.md) (acciones) |
 | Documentos relacionados | [03.2 Informe de estado](20261030%2003.2%20Informe%20de%20estado%20del%20proyecto%20V_1_0_0.md) · [03.3 Impedimentos](20261030%2003.3%20Registro%20de%20Impedimentos%20V_1_0_0.md) · [Flujo de trabajo GitFlow](20261030%20Flujo%20de%20trabajo%20GitFlow%20V_1_0_0.md) |
 
 > **Estado de los compromisos.** Las fechas salen de la Retrospectiva. Los puntos y la capacidad del Sprint 4 se definen en el *Planning* y en Jira.

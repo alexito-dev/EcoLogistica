@@ -98,6 +98,7 @@ export default function PaginaRutas() {
   return (
     <>
       <Hero
+        seccion="Planificación del día"
         titulo="Rutas"
         subtitulo="Vista previa de las rutas del día con los pedidos registrados y los vehículos con turno."
         accion={

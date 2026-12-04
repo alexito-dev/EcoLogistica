@@ -64,6 +64,7 @@ export default function PaginaPedidos({ puedeRegistrar }: Props) {
   return (
     <>
       <Hero
+        seccion="Registro de pedidos"
         titulo="Pedidos"
         subtitulo="Registre y consulte los pedidos de última milla con su ventana horaria."
         accion={
