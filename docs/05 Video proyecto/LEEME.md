@@ -4,10 +4,10 @@
 
 | Campo | Valor |
 |---|---|
-| Archivo | `EcoLogistica Huancayo - Video del proyecto.mp4` (en esta carpeta) |
+| Archivo | [`EcoLogistica Huancayo - Video del proyecto.mp4`](EcoLogistica%20Huancayo%20-%20Video%20del%20proyecto.mp4) (en esta carpeta) |
 | Duración objetivo | 5 min ± 15 s |
-| Formato | MP4 (H.264 + AAC), 1920 × 1080 |
-| Tamaño máximo | Menos de 100 MB (límite por archivo de GitHub) |
+| Formato | MP4 |
+| Tamaño | 185 MB, guardado con Git LFS porque supera el límite de 100 MB por archivo de GitHub |
 
 ## Estructura
 
@@ -25,3 +25,4 @@ La demostración usa datos sintéticos de Huancayo; no muestra datos personales 
 | Versión | Fecha | Autor | Cambio |
 |---|---|---|---|
 | 1.0.0 | 04/12/2026 | Zorrilla Apumayta, Alex Jesus | Especificación del video y de sus dos segmentos. |
+| 1.1.0 | 04/12/2026 | Zorrilla Apumayta, Alex Jesus | Se agrega el video del proyecto (Git LFS). |

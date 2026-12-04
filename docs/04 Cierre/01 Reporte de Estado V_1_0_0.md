@@ -48,7 +48,7 @@ Pruebas al corte, ejecutadas el 04/12/2026: backend **231 aprobadas y 9 omitidas
 | Repetir el SUS con personal de DistriRápido S.A.C. (acción 3, Sprint 4) | 30/11/2026 | No realizado; el SUS vigente es 77,5 con n = 5 voluntarios |
 | Puerta de calidad SonarQube en CI (acción 4) | 27/11/2026 | No realizado: faltan `SONAR_TOKEN` y `SONAR_HOST_URL` |
 | Protección de la rama `main` (acción 5) | 27/11/2026 | No realizado |
-| Video MP4 del proyecto en `docs/05 Video proyecto` | 04/12/2026 | Guion entregado; la grabación la hace el equipo |
+| Video MP4 del proyecto en `docs/05 Video proyecto` | 04/12/2026 | Entregado el 04/12/2026 ([video](../05%20Video%20proyecto/LEEME.md)) |
 
 **Causa raíz de las desviaciones**
 

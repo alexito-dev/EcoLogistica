@@ -1,3 +1,4 @@
 # Los scripts que se ejecutan en Linux (contenedor, CI) deben conservar saltos de línea LF.
 *.sh text eol=lf
 Dockerfile text eol=lf
+docs/05[[:space:]]Video[[:space:]]proyecto/*.mp4 filter=lfs diff=lfs merge=lfs -text
