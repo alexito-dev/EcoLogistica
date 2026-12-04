@@ -147,7 +147,7 @@ Cada cambio pasa por GitHub Actions: estilo, pruebas, E2E en tres navegadores, d
 
 - Las retrospectivas registran una mejora de la dinámica del Sprint 1 al Sprint 4: de compromisos sin código base a cuatro capas de verificación automática.
 - Contribución visible en el historial de Git de todos los integrantes, con roles definidos en el [README](../../README.md#4-equipo-de-trabajo-y-responsabilidades).
-- El estado de ánimo por sprint se registra en el Mood Chart de los [Radiadores](05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md#4-mood-chart-estado-de-ánimo-del-equipo), completado por cada integrante.
+- El estado de ánimo por sprint se registra en el Mood Chart de los [Radiadores](05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md#4-mood-chart-estado-de-ánimo-del-equipo), con la valoración que cada integrante entregó el 30/11/2026 y que el director consolidó.
 
 **Transición operativa y cierre administrativo:**
 

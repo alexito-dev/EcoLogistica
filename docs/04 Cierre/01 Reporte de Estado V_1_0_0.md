@@ -100,7 +100,6 @@ La reserva de S/ 5,843.40 no se usó. Con el CPI actual, terminar todo el alcanc
 1. Sustentación del 04/12/2026 (15:20–15:40) con la demostración de 10 minutos.
 2. Video MP4 de unos 5 minutos en `docs/05 Video proyecto` (1 min de *elevator pitch* y 4 min de demostración).
 3. Etiqueta `v1.0.0` y traspaso del backlog al patrocinador.
-4. Mood Chart completado por cada integrante (sección 4 de los [Radiadores](05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md)).
 
 **Costos planificados para el próximo periodo**
 

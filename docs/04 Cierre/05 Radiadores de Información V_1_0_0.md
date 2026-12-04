@@ -52,19 +52,28 @@ Los gráficos 1 a 3 son capturas del tablero Jira del proyecto (`continental-tea
 
 ## 4. Mood Chart (Estado de Ánimo del Equipo)
 
-Escala: 5 = 😀 muy bien · 4 = 🙂 bien · 3 = 😐 neutral · 2 = 🙁 mal · 1 = 😞 muy mal. Cada integrante registra su propio valor; nadie lo completa por otra persona.
+Escala: 5 = 😀 muy bien · 4 = 🙂 bien · 3 = 😐 normal · 2 = 🙁 mal · 1 = 😞 muy mal.
 
 | Integrante / Rol | Sprint 1 | Sprint 2 | Sprint 3 | Sprint Final |
 |---|:---:|:---:|:---:|:---:|
-| Zorrilla Apumayta, Alex Jesus — Director del proyecto | — | — | — | — |
-| Anco Porras, Jhean Pier Julio — Arquitecto / servicios API | — | — | — | — |
-| Hilario Talavera, Alexander Daniel — Optimización | — | — | — | — |
-| Vera Zea, Jhoanna Hade — Interfaz / experiencia de usuario | — | — | — | — |
-| Isidro Casio, Jose Luis — Calidad / operaciones | — | — | — | — |
+| Zorrilla Apumayta, Alex Jesus (Director del proyecto) | 4 🙂 | 3 😐 | 3 😐 | 5 😀 |
+| Anco Porras, Jhean Pier Julio (Arquitecto / servicios API) | 3 😐 | 3 😐 | 4 🙂 | 4 🙂 |
+| Hilario Talavera, Alexander Daniel (Optimización) | 4 🙂 | 2 🙁 | 4 🙂 | 5 😀 |
+| Vera Zea, Jhoanna Hade (Interfaz / experiencia de usuario) | 4 🙂 | 4 🙂 | 3 😐 | 5 😀 |
+| Isidro Casio, Jose Luis (Calidad / operaciones) | 3 😐 | 4 🙂 | 4 🙂 | 4 🙂 |
+| **Promedio del equipo** | **3,6** | **3,2** | **3,6** | **4,6** |
 
-«—» = valor aún no registrado por la persona.
+**Origen de los datos:** cada integrante entregó su propia valoración de los cuatro sprints el 30/11/2026, y el director del proyecto las consolidó en esta tabla. Es una valoración retrospectiva hecha al cierre, no un registro tomado al final de cada sprint.
 
-**Interpretación del clima laboral:** el equipo no registró el estado de ánimo durante los sprints. Ninguna de las cuatro retrospectivas incluyó una medición de ánimo, así que la tabla se completa al cierre con la percepción de cada integrante y no se reconstruyen valores. Lo que sí está documentado en las retrospectivas es la presión de los sprints 1 y 3: un compromiso optimista sin capacidad medida y una regularización administrativa de Jira. También consta el cambio en el Sprint 4, con más trabajo automatizado y menos retrabajo manual. Para la fase siguiente, el ánimo se registra en cada daily o al cierre de cada sprint.
+**Comentarios individuales:**
+
+- **Zorrilla:** la coordinación del equipo y el cumplimiento de los plazos generaron cierta presión, pero quedó satisfecho con el resultado final.
+- **Anco:** tuvo dificultades con la integración de los servicios API, pero logró resolverlas durante los últimos sprints.
+- **Hilario:** la optimización de rutas fue un desafío, aunque los resultados obtenidos lo motivaron a seguir mejorando.
+- **Vera:** los cambios en la interfaz generaron trabajo adicional, pero está satisfecha con el diseño final del aplicativo.
+- **Isidro:** la detección de errores y las pruebas finales aumentaron la carga de trabajo, pero permitieron mejorar la calidad del sistema.
+
+**Interpretación del clima laboral:** el ánimo arranca en un nivel normal-alto (3,6) y baja en el Sprint 2 (3,2). El punto más bajo de todo el registro es Optimización (2) en ese sprint, cuando el motor de rutas seguía sin construirse y hubo que replantear el alcance el 09/10. En el Sprint 3 vuelve a 3,6 con la entrega de rutas y mapa, aunque Interfaz y Dirección bajan a 3 por los cambios de pantalla y la regularización administrativa de Jira. En el cierre llega al valor más alto (4,6), con el producto publicado, el despliegue automático y las pruebas en verde. La tendencia coincide con la del EVM: el desempeño (CSI de 0,37 → 0,51 → 0,66) y el ánimo mejoran a medida que el trabajo se vuelve visible y verificable. Para la fase siguiente, el ánimo se registra por persona al cierre de cada sprint y no de forma retrospectiva.
 
 ## 5. Tableros de Retrospectiva
 
@@ -84,4 +93,4 @@ Fuente completa: [Retrospectiva del Sprint 4](../03%20Implementaci%C3%B3n/Sprint
 
 | Versión | Fecha | Autor | Cambio |
 |---|---|---|---|
-| 1.0.0 | 04/12/2026 | Zorrilla Apumayta, Alex Jesus | Primera emisión: capturas reales de Jira (burndown del Sprint 2, burnup del Sprint 3 y backlog), Mood Chart con escala y celdas por integrante, tablero de retrospectiva del Sprint 4. |
+| 1.0.0 | 04/12/2026 | Zorrilla Apumayta, Alex Jesus | Primera emisión: capturas reales de Jira (burndown del Sprint 2, burnup del Sprint 3 y backlog), Mood Chart con las valoraciones que cada integrante entregó el 30/11/2026, tablero de retrospectiva del Sprint 4. |
